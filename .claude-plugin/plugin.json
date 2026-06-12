@@ -1,0 +1,14 @@
+{
+  "name": "recipe-api",
+  "displayName": "Recipe API",
+  "version": "1.0.0",
+  "description": "25,000+ structured recipes with USDA nutrition inside Claude Code — bundles the Recipe API MCP connector with four goal-shaped skills: weekly meal planning, pantry cooking, macro coaching, and dinner-party hosting.",
+  "author": {
+    "name": "Recipe API",
+    "url": "https://recipe-api.com"
+  },
+  "homepage": "https://recipe-api.com/skills",
+  "repository": "https://github.com/recipe-api/claude-skills",
+  "license": "MIT",
+  "keywords": ["recipes", "nutrition", "meal-planning", "macros", "cooking", "usda", "food"]
+}

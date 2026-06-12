@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "recipe-api",
+  "description": "Recipe API plugins for Claude — structured recipe data, USDA nutrition, and goal-shaped cooking skills",
+  "owner": {
+    "name": "Recipe API",
+    "email": "paul@recipe-api.com"
+  },
+  "plugins": [
+    {
+      "name": "recipe-api",
+      "description": "25,000+ structured recipes with USDA nutrition inside Claude Code — bundles the Recipe API MCP connector with four goal-shaped skills: weekly meal planning, pantry cooking, macro coaching, and dinner-party hosting.",
+      "author": {
+        "name": "Recipe API",
+        "url": "https://recipe-api.com"
+      },
+      "category": "productivity",
+      "source": "./",
+      "homepage": "https://recipe-api.com/skills",
+      "keywords": ["recipes", "nutrition", "meal-planning", "macros", "cooking"]
+    }
+  ]
+}

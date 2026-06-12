@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "recipe-api": {
+      "type": "http",
+      "url": "https://recipe-api.com/api/mcp"
+    }
+  }
+}
