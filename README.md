@@ -1,7 +1,7 @@
 # Recipe API — Claude Skills & Plugin
 
 Goal-shaped Agent Skills that pair with the [Recipe API MCP connector](https://recipe-api.com/mcp):
-25,000+ chef-written recipes, 32 USDA-backed nutrients per serving, and
+25,000+ structured recipes, 32 USDA-backed nutrients per serving, and
 on-demand recipe generation — packaged into workflows Claude runs well.
 
 Browse them with install guides at **[recipe-api.com/skills](https://recipe-api.com/skills)**.
@@ -40,8 +40,9 @@ takes under a minute at [recipe-api.com/signup](https://recipe-api.com/signup)
 ## Notes
 
 - Skills contain no credentials and make no network calls themselves — they
-  guide Claude's use of the connector's nine tools.
-- The skills are quota-aware by design: free discovery before metered
-  fetches, and generation only with your confirmation.
+  guide Claude's use of the connector's tools.
+- Every successful search, filter or recipe fetch uses one request from your
+  plan ([plans and limits](https://recipe-api.com/pricing)). Generation has its
+  own allowance, and the skills ask before they use it.
 
 — [recipe-api.com](https://recipe-api.com) · [docs](https://recipe-api.com/docs) · support: paul@recipe-api.com
